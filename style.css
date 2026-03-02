@@ -5,19 +5,6 @@
     font-family: "Roboto", sans-serif;
 }
 
-.divSelects {
-    position: relative;
-    margin-top: 20px;
-    text-align: center;
-}
-
-.listra {
-    background-color: #5B0B9B;
-    height: 200%;
-    width: 90px;
-    position: absolute;
-}
-
 body {
     height: 100vh;
     display: flex;
@@ -25,71 +12,37 @@ body {
     background-color: white;
 }
 
+/* DARK MODE */
 .dark-mode {
     background-color: black;
 }
 
+/* BARRA LATERAL */
+.listra {
+    background-color: #5B0B9B;
+    height: 100vh;
+    width: 90px;
+    position: fixed;
+    left: 0;
+    top: 0;
+}
+
+/* HEADER */
 header {
-    padding: 8px;
-    align-items: center;
     padding: 56px;
 }
 
-button {
-    position: absolute;
+/* TITULO */
+h1 {
     display: flex;
-    padding: 16px;
-    right: 20px;
-    height: 30px;
-    cursor: pointer;
-    border: none;
-    background-color: transparent;
-}
-
-main {
-    height: 100vh;
-    display: grid;
     justify-content: center;
+    color: #5B0B9B;
+    font-size: 64px;
+    padding: 24px;
 }
 
-.text1 {
-    padding-top: 64px;
-    height: 56px;
-}
-
-.text2 {
-    height: 56px;
-    padding-bottom: 64px;
-}
-
-.text1 input {
-    background-color: transparent;
-    background-image: url(./img/brasil.png);
-    background-repeat: no-repeat;
-    background-position: right;
-    padding: 16px;
-    width: 867px;
-    outline: none;
-    border-top-style: none;
-    border-left-style: none;
-    border-right-style: none;
-}
-
-.text2 input {
-    background-color: transparent;
-    background-image: url(./img/eua.png);
-    background-repeat: no-repeat;
-    background-position: right;
-    padding: 16px;
-    width: 867px;
-    outline: none;
-    border-top-style: none;
-    border-left-style: none;
-    border-right-style: none;
-}
-
+/* SELECTS */
 .divSelects {
-    position: relative;
     margin-top: 20px;
     text-align: center;
 }
@@ -99,31 +52,45 @@ main {
     height: 40px;
 }
 
-h1 {
+/* MAIN */
+main {
+    flex: 1;
     display: flex;
-    justify-content: center;
-    color: #5B0B9B;
-    font-size: 64px;
-    padding: 24px;
+    flex-direction: column;
+    align-items: center;
 }
 
-footer {
-    display: flex;
-    color: purple;
-    justify-content: center;
-    padding: 36px;
+/* INPUTS */
+.text1,
+.text2 {
+    width: 867px;
+    margin: 60px 0;
+    position: relative;
 }
 
-.text1 {
-    padding-top: 64px;
-    height: 56px;
-    position: relative; 
+/* INPUT ESTILO PADRÃO */
+.text1 input,
+.text2 input {
+    width: 100%;
+    padding: 16px;
+    padding-right: 80px; /* espaço para a imagem */
+    border: none;
+    border-bottom: 2px solid #999;
+    outline: none;
+    background-color: transparent;
+
+    /* IMAGEM DO TRADUTOR */
+    background-image: url(./img/tradutor.png);
+    background-repeat: no-repeat;
+    background-position: right 30px center;
+    background-size: 40px; /* mesmo tamanho das bandeiras */
 }
 
+/* BOTÃO MICROFONE */
 #microphoneButton {
-    position: fixed; 
-    bottom: 340px; 
-    right: 30px; 
+    position: fixed;
+    bottom: 340px;
+    right: 30px;
     background-color: transparent;
     border: none;
     cursor: pointer;
@@ -131,4 +98,12 @@ footer {
 
 #microphoneButton img {
     width: 40px;
+}
+
+/* FOOTER */
+footer {
+    display: flex;
+    justify-content: center;
+    padding: 36px;
+    color: purple;
 }
